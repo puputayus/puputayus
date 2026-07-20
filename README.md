@@ -5,19 +5,12 @@
 <h1 align="center">Hi there, I'm Puput Ayu Setiawati 👋</h1>
 
 <h3 align="center">
-Applied Data Science Student | Data Analyst | Machine Learning Enthusiast
+Data Analyst | Data Scientist | Machine Learning Enthusiast
 </h3>
 
 <p align="center">
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Data+Science+Enthusiast;Machine+Learning+%26+NLP+Explorer;Building+Insightful+Data+Solutions;Always+Learning+Something+New!" />
 </p>
-
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=puputayus&label=Profile%20Views&color=0e75b6&style=flat" />
-<img src="https://img.shields.io/github/followers/puputayus?label=Followers&style=social"/>
-</p>
-
 
 ---
 
@@ -41,7 +34,7 @@ I'm an Applied Data Science student passionate about transforming data into mean
 ### Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,postgresql,mysql"/>
+<img src="https://skillicons.dev/icons?i=python,html,css,postgresql,mysql"/>
 </p>
 
 ### Data Science & Machine Learning
@@ -150,7 +143,7 @@ Business Intelligence
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/puputayusetiawati/">
+<a href="[https://www.linkedin.com/in/puputayusetiawati/](https://www.linkedin.com/in/puput-ayu-setiawati-57a27b348/)">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
