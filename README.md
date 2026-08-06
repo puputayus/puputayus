@@ -1,4 +1,4 @@
-![puputayus](github-header-banner.png)
+![puputayus](github-header.png)
 
 <div align="center">
 
