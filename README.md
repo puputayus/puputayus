@@ -28,7 +28,7 @@ I am a Bachelor of Applied Data Science with a strong interest in data analytics
 
 My work focuses on transforming raw data into reliable insights, building predictive models, and developing practical applications that make data easier to understand and use.
 
-##### Focus Areas
+#### Focus Areas
 | Area | What I Do |
 | --- | --- |
 | Preparation Data | Clean, structure, and prepare raw data so it is ready for analysis and modeling. |
@@ -37,7 +37,7 @@ My work focuses on transforming raw data into reliable insights, building predic
 | AI & Deep Learning | Explore intelligent systems, including NLP, text classification, and deep learning approaches. |
 | Analytical Application Development | Develop applications that connect data processing, machine learning models, and user-friendly interfaces. |
 
-##### Featured Interests
+#### Featured Interests
 
 <table>
   <tr>
@@ -77,18 +77,18 @@ My work focuses on transforming raw data into reliable insights, building predic
 
 ### 🚀 Tech Stack
 
-##### Programming
+#### Programming
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,r,mysql,php,html,css" alt="Programming" />
 </p>
 
-##### Data Analytics
+#### Data Analytics
 
 ![Exploratory Data Analysis](https://img.shields.io/badge/Exploratory%20Data%20Analysis-2E86AB?style=flat-square&logo=googleanalytics&logoColor=white) ![Data Cleaning](https://img.shields.io/badge/Data%20Cleaning-00A896?style=flat-square&logo=openrefine&logoColor=white) ![Data Mining](https://img.shields.io/badge/Data%20Mining-4B8BBE?style=flat-square&logo=databricks&logoColor=white) ![Statistical Analysis](https://img.shields.io/badge/Statistical%20Analysis-6A4C93?style=flat-square&logo=googleanalytics&logoColor=white) ![Data Visualization](https://img.shields.io/badge/Data%20Visualization-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-0A66C2?style=flat-square&logo=looker&logoColor=white)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Predictive Modeling](https://img.shields.io/badge/Predictive%20Modeling-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Natural Language Processing](https://img.shields.io/badge/Natural%20Language%20Processing-154F3C?style=flat-square&logo=python&logoColor=white) ![Sentiment Analysis](https://img.shields.io/badge/Sentiment%20Analysis-E4405F?style=flat-square&logo=buffer&logoColor=white) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Big Data Analytics](https://img.shields.io/badge/Big%20Data%20Analytics-FFCA28?style=flat-square&logo=apache&logoColor=black)
 
-##### Tools and Application
+#### Tools and Application
 
 ###### Development & Automation
 ![Visual Studio Code](https://img.shields.io/badge/Visual_Studio_Code-0078D4?flat-square&logo=visual%20studio%20code&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black) ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
