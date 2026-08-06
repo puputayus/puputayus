@@ -1,8 +1,10 @@
 ![puputayus](github-header-banner.png)
 
-<h1 align="center">Hi, I'm Puput Ayu Setiawati 👋</h1>
+<div align="center">
 
-<h2 align="center">Data Analyst | Data Scientist | Machine Learning Enthusiast</h2>
+# Hi, I'm Puput Ayu Setiawati 👋
+
+### Data Analyst | Data Scientist | Machine Learning Enthusiast
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Data+Science+Enthusiast;Machine+Learning+%26+NLP+Explorer;Building+Insightful+Data+Solutions;Always+Learning+Something+New!" alt="Typing SVG" />
